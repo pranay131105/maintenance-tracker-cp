@@ -1,0 +1,7 @@
+build/
+data/equipment.txt
+*.o
+*.d
+*.swp
+.vscode/
+core
