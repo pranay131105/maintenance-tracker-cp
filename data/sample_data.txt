@@ -1,0 +1,5 @@
+1001|Hydraulic Press|90|2026-08-01
+1002|CNC Lathe|30|2026-12-01
+1003|Conveyor Belt A|60|2026-10-15
+1004|Air Compressor|180|2026-07-10
+1005|Welding Robot|14|2026-12-10
