@@ -125,4 +125,4 @@ Every function returns a `StatusCode` (`ERR_NULL`, `ERR_INVALID`, `ERR_DUPLICATE
 - Configurable "due soon" window
 
 ## GitHub Repository
-https://github.com/pranay131105/equipment-maintenance-tracker
+https://https://github.com/pranay131105/maintenance-tracker-cp

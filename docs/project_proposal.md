@@ -10,7 +10,7 @@ Factory Equipment Maintenance Tracker (C Console Application)
 | Roll number | 42 |
 | Division / batch | div1 S3 |
 | Project title | Factory Equipment Maintenance Tracker |
-| GitHub repository | https://github.com/pranay131105/equipment-maintenance-tracker |
+| GitHub repository | https://github.com/pranay131105/maintenance-tracker-cp |
 
 ## 5.3 Engineering Scenario
 - **Domain:** Manufacturing / equipment maintenance.
